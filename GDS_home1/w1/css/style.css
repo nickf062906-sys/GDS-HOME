@@ -1,0 +1,31 @@
+p {
+    color: blue;
+}
+
+body{
+    background-image: url('background.jpg');
+     background-repeat: no-repeat;
+     background-size: cover;
+}
+
+#title{
+    color: cornflowerblue;
+    font-size: 100px;
+    border: 5px solid brown; width: 1000px; height: 140px;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+#AboutMe{
+    font-size: 30px;
+    color: darkolivegreen;
+}
+
+.DivStyle{
+        text-align: center;
+        border: 5pc solid brown; width: 1500px; height: 600px;
+        border-width: 10px 10px 10px 10px;
+        margin: 0 auto;
+        margin-top: 100px
+}
+
